@@ -1,0 +1,26 @@
+# Игнорируем папку сборки Maven
+target/
+
+# Игнорируем папку сборки других инструментов (например, для Gradle)
+build/
+
+# Игнорируем файлы, генерируемые IDE (NetBeans, IntelliJ, Eclipse)
+.nb-gradle/
+.nbattrs
+.nb-gradle-properties
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+bin/
+dist/
+
+# Игнорируем файлы логов
+*.log
+
+# Игнорируем файлы системные (например, на macOS)
+.DS_Store
+Thumbs.db
